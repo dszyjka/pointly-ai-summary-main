@@ -43,8 +43,3 @@ The project consists of a high-performance Python backend API and a modern, nati
 The application follows a client-server architecture:
 1. **Android App (Frontend):** Handles user interactions, file selection, and displays summaries. It communicates with the backend via a type-safe networking layer built with **Retrofit**.
 2. **FastAPI (Backend):** Receives requests from the mobile app, processes files through a custom data pipeline, communicates with the **Gemini API** for text summarization, and manages data persistence using **SQLModel**.
-
----
-
-## 📝 Project Status
-This project is currently **in progress**.
